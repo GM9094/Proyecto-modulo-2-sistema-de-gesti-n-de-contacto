@@ -15,8 +15,6 @@ El sistema permite:
 
 El objetivo principal del proyecto es aplicar estructuras de datos, modularización, pruebas unitarias y buenas prácticas de desarrollo.
 
----
-
 ## Funcionalidades principales
 
 - Agregar contactos con los siguientes atributos:
@@ -35,6 +33,3 @@ El objetivo principal del proyecto es aplicar estructuras de datos, modularizaci
 - Persistencia automática de datos usando archivos JSON
 - Pruebas unitarias para validar el funcionamiento del sistema
 
----
-
-## Estructura del proyecto
